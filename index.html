@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="dark" />
+    <script>
+      try {
+        localStorage.removeItem('meshradar-color-scheme');
+        if (localStorage.getItem('meshradar-theme-v3') === 'sunlight') {
+          document.documentElement.setAttribute('data-theme', 'sunlight');
+          document.querySelector('meta[name="color-scheme"]').content = 'light';
+        }
+      } catch (e) {}
+    </script>
+    <meta name="theme-color" content="#0b1b13" />
+    <meta
+      name="description"
+      content="MeshRadar // RF-926 — Open-source, 100% local Meshtastic RF Analyzer, Fresnel Line-of-Sight Studio, Wardriving Coverage Map, Antenna A/B Benchmark & LoRa Wireshark over Web Serial & Web Bluetooth."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="MeshRadar // RF-926 — Meshtastic RF Analyzer & Coverage Studio" />
+    <meta
+      property="og:description"
+      content="Connect your Meshtastic radio over USB or Bluetooth directly in the browser. Zero backend, live RF radar, Fresnel LOS, LoRa Wireshark, asymmetric link detection & Antenna A/B lab."
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="MeshRadar // RF-926 — Meshtastic RF Analyzer" />
+    <meta
+      name="twitter:description"
+      content="100% local Meshtastic RF diagnostics, Fresnel LOS, Wardriving hex maps, Antenna A/B lab & LoRa Wireshark over Web Serial & Web Bluetooth."
+    />
+    <title>MeshRadar // RF-926 — Meshtastic RF Analyzer &amp; Coverage Studio</title>
+    <link rel="icon" type="image/svg+xml" href="./icon.svg" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script>
+      if (typeof globalThis.process === 'undefined') {
+        globalThis.process = { env: {}, browser: true, versions: {}, cwd: () => '/' };
+      }
+    </script>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

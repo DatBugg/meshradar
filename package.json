@@ -1,0 +1,33 @@
+{
+  "name": "mesh-radar",
+  "version": "2.0.0",
+  "license": "MIT",
+  "type": "module",
+  "description": "MeshRadar // RF-926 — Open-source Meshtastic RF Analyzer, Fresnel LOS Studio, Wardriving Coverage Map, Antenna A/B Benchmark & LoRa Wireshark PWA",
+  "scripts": {
+    "start": "vite --port 3005 --host --open",
+    "dev": "vite --port 3005 --host",
+    "build": "tsc && vite build",
+    "preview": "vite preview --port 3005 --host",
+    "test": "node --experimental-strip-types --test src/__tests__/*.test.ts"
+  },
+  "dependencies": {
+    "@meshtastic/core": "^2.6.7",
+    "@meshtastic/protobufs": "^2.8.3",
+    "@meshtastic/transport-http": "^0.2.5",
+    "@meshtastic/transport-web-bluetooth": "^0.1.5",
+    "@meshtastic/transport-web-serial": "^0.2.5",
+    "buffer": "^6.0.3",
+    "lucide-react": "^0.469.0",
+    "maplibre-gl": "^6.23.1",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.3.4",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.6"
+  }
+}
