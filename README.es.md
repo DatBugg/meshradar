@@ -178,8 +178,29 @@ flowchart LR
 ---
 
 <div align="center">
-  <sub>
-    <b>Política estricta sin datos falsos:</b> sin modos demo, sin nodos inventados ni telemetría sintética — todo arranca limpio en <code>0</code> hasta conectar una radio real.<br />
-    Bajo <a href="LICENSE">Licencia MIT</a> · Hecho para la comunidad Meshtastic &amp; LoRa RF.
-  </sub>
+
+<h3>Creado por Gonzalo Galante</h3>
+
+<p>
+  <a href="https://gjgalante.com"><img src="https://img.shields.io/badge/Web-gjgalante.com-0f172a?style=flat-square&logo=googlechrome&logoColor=00e676" alt="gjgalante.com" /></a>
+  <a href="https://labs.gjgalante.com"><img src="https://img.shields.io/badge/Labs-labs.gjgalante.com-0f172a?style=flat-square&logo=experiments&logoColor=38bdf8" alt="labs.gjgalante.com" /></a>
+  <a href="https://arcade.gjgalante.com"><img src="https://img.shields.io/badge/Arcade-arcade.gjgalante.com-0f172a?style=flat-square&logo=gamepad&logoColor=a855f7" alt="arcade.gjgalante.com" /></a>
+  <a href="https://hackathons.gjgalante.com"><img src="https://img.shields.io/badge/Hackathons-hackathons.gjgalante.com-0f172a?style=flat-square&logo=trophy&logoColor=f59e0b" alt="hackathons.gjgalante.com" /></a>
+</p>
+
+<p>
+  <a href="https://x.com/GJGalante1"><img src="https://img.shields.io/badge/X-@GJGalante1-000000?style=flat-square&logo=x&logoColor=white" alt="X" /></a>
+  <a href="https://www.youtube.com/@gjgalante"><img src="https://img.shields.io/badge/YouTube-@gjgalante-FF0000?style=flat-square&logo=youtube&logoColor=white" alt="YouTube" /></a>
+  <a href="https://www.instagram.com/gjgalante/"><img src="https://img.shields.io/badge/Instagram-@gjgalante-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" /></a>
+  <a href="https://www.linkedin.com/in/gonzalo-galante/"><img src="https://img.shields.io/badge/LinkedIn-gonzalo--galante-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://github.com/DatBugg"><img src="https://img.shields.io/badge/GitHub-@DatBugg-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
+</p>
+
+<br />
+
+<sub>
+  <b>Política estricta sin datos falsos:</b> sin modos demo, sin nodos inventados ni telemetría sintética — todo arranca limpio en <code>0</code> hasta conectar una radio real.<br />
+  Bajo <a href="LICENSE">Licencia MIT</a> · Hecho para la comunidad Meshtastic &amp; LoRa RF.
+</sub>
+
 </div>
